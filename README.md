@@ -7,3 +7,5 @@ Attendu dans la CI : la validation du manifeste échoue, pas d'image publiée, p
 ## Limites
 
 Ce dépôt n'a pas de `Dockerfile` : il ne passe pas tel quel le workflow du Lab 3b. Il sert à la détection des types, aux tests du projet et à la soutenance.
+
+Branché sur Kraken (`.github/workflows/ci.yml`).
